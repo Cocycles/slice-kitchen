@@ -114,6 +114,14 @@ git checkout pineapple-responsibly
 bitx impact --offline --repo ../slice-drone    # Act 3
 ```
 
+See the menu as customers would, on any branch:
+
+```sh
+bitx start         # the workspace UI: every unit's API, docs and previews; open menu → Preview
+```
+
+On `add-pineapple`, the menu preview already shows the new line: `🍕 pineapple  $9.99`.
+
 `bitx status` on `main`:
 
 ```

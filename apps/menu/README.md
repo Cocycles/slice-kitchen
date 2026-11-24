@@ -9,11 +9,17 @@ node apps/menu/src/index.ts
 # mushroom   $1.20
 ```
 
+## Preview
+
+`src/menu.preview.tsx` renders the menu as customers see it (`FullMenu`, `JustCheese`): run `bitx start` and open
+`menu`. On a branch that adds a topping, the preview shows it before anyone deploys.
+
 ## API
 
 | Export | What it does |
 | --- | --- |
 | `renderMenu()` | the menu, one line per topping with its price |
 | `heroPizza()` | the photo pizza: every topping, baked |
+| `Menu` (`src/menu.tsx`) | the menu as a React component |
 
 Built on `@slice/dough`, `@slice/money`, `@slice/oven` and `@slice/toppings`.
