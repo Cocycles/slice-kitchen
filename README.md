@@ -16,7 +16,8 @@ slice-kitchen/
 └── apps/menu            @slice/menu       the menu on the website
 ```
 
-A plain pnpm workspace with no build step and no special setup.
+A plain pnpm workspace with no build step. The one bitx file is a 6-line `workspace.jsonc`: bitx finds the
+units from the `package.json` files you already have.
 
 ## Act 1: the pull request that looked fine
 
@@ -103,7 +104,6 @@ git clone https://github.com/Cocycles/slice-kitchen
 git clone https://github.com/Cocycles/slice-drone
 cd slice-kitchen && pnpm install
 
-bitx init          # finds the 6 packages; writes workspace.jsonc and bit.lock, nothing else
 bitx status        # each unit: kind, version, API size, who uses it
 bitx api oven      # oven's public API, read from source
 

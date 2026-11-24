@@ -22,8 +22,6 @@ jobs:
       - run: pnpm install --frozen-lockfile
       - run: pnpm test
       - run: npm install -g @cocycles/bitx@next
-      # finds the packages (writes workspace.jsonc and bit.lock on the runner only)
-      - run: bitx init --skip-interactive
 
       - name: What does this change break?
         run: |
