@@ -1,0 +1,52 @@
+# On every pull request: the kitchen's tests, then what the change does to the APIs and to the drone team's repo.
+# The PR gets the report as a comment, and the check fails on a breaking change.
+name: impact
+on: pull_request
+
+permissions:
+  contents: read
+  pull-requests: write
+
+jobs:
+  impact:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm test
+      - run: npm install -g @cocycles/bitx@next
+      # finds the packages (writes workspace.jsonc and bit.lock on the runner only)
+      - run: bitx init --skip-interactive
+
+      - name: What does this change break?
+        run: |
+          base="origin/${{ github.base_ref }}"
+          drone="https://github.com/Cocycles/slice-drone"
+          NO_COLOR=1 bitx impact --offline --base "$base" --repo "$drone" | tee impact.txt
+          bitx impact --offline --base "$base" --repo "$drone" --json > impact.json
+
+      - name: Comment on the pull request
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          { echo '### 🍕 bitx impact'; echo; echo '```'; cat impact.txt; echo '```'; } > comment.md
+          gh pr comment ${{ github.event.pull_request.number }} --body-file comment.md --edit-last --create-if-none
+
+      - name: Fail on a breaking change
+        run: |
+          node -e '
+            const report = require("./impact.json");
+            const breaking = Object.entries(report.apiChanges ?? {}).flatMap(([unit, changes]) =>
+              changes.filter((c) => c.verdict === "breaking").map((c) => `${unit}: ${c.name}: ${c.reason}`));
+            if (breaking.length) {
+              console.error("Breaking API changes:\n  " + breaking.join("\n  "));
+              process.exit(1);
+            }
+          '
