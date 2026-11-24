@@ -1,0 +1,25 @@
+# @slice/billing
+
+The service that charges per pizza: an $8.00 base, plus each topping.
+
+```ts
+import { invoice, start } from "@slice/billing";
+
+invoice({ dough, toppings: ["cheese", "basil"] }); // { cents: 1000, currency: "USD" }
+
+start(3000); // POST /invoice with a pizza → { "total": "$10.00" }
+```
+
+```sh
+curl -X POST localhost:3000/invoice -d '{"dough":{"flour":250,"water":163,"rested":true},"toppings":["cheese"]}'
+# {"total":"$9.50"}
+```
+
+## API
+
+| Export | What it does |
+| --- | --- |
+| `invoice(pizza)` | what a pizza costs, as `Money` |
+| `start(port = 3000)` | the HTTP server (Node's own `http`, no framework) |
+
+Built on `@slice/money`, `@slice/oven` and `@slice/toppings`.

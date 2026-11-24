@@ -1,0 +1,24 @@
+# @slice/toppings
+
+What goes on a pizza, and what it costs.
+
+```ts
+import { TOPPINGS, priceOf } from "@slice/toppings";
+
+TOPPINGS; // ["cheese", "basil", "mushroom"]
+priceOf("mushroom"); // { cents: 120, currency: "USD" }
+```
+
+## API
+
+| Export | What it does |
+| --- | --- |
+| `Topping` | `"cheese" \| "basil" \| "mushroom"` |
+| `TOPPINGS` | every topping, in menu order |
+| `priceOf(topping)` | its price, as `Money` from `@slice/money` |
+
+Adding a topping widens `Topping`: code that creates toppings is fine, but code that reads them (a `switch`
+with a case per topping) may not handle the new one. Tell the teams that use it.
+
+Used by `@slice/oven`, `@slice/billing`, `@slice/menu`, and
+[slice-drone](https://github.com/Cocycles/slice-drone), which balances its rotors per topping.

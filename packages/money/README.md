@@ -1,0 +1,22 @@
+# @slice/money
+
+Money, in cents, so nobody ever owes $0.30000000000000004.
+
+```ts
+import { add, format, money } from "@slice/money";
+
+const total = add(money(800), money(150)); // { cents: 950, currency: "USD" }
+format(total); // "$9.50"
+```
+
+## API
+
+| Export | What it does |
+| --- | --- |
+| `money(cents, currency = "USD")` | an amount of money |
+| `add(a, b)` | the sum; throws when the currencies differ (no dollars plus euros) |
+| `format(m)` | `$12.50`, `€9.00` |
+| `Money` | `{ cents: number; currency: Currency }` |
+| `Currency` | `"USD" \| "EUR"` (crypto was discussed; crypto was declined) |
+
+Used by `@slice/toppings`, `@slice/billing` and `@slice/menu`.

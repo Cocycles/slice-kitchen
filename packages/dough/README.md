@@ -1,0 +1,21 @@
+# @slice/dough
+
+Every pizza starts here. 65% hydration. Non-negotiable.
+
+```ts
+import { knead, rest } from "@slice/dough";
+
+const dough = rest(knead(250)); // { flour: 250, water: 163, rested: true }
+```
+
+## API
+
+| Export | What it does |
+| --- | --- |
+| `knead(flour)` | fresh dough from grams of flour, at 65% hydration |
+| `rest(dough)` | rested dough (the oven won't bake anything else) |
+| `Dough` | `{ flour: Grams; water: Grams; rested: boolean }` |
+| `Grams` | `number` |
+
+Used by `@slice/oven`, `@slice/menu`, and the drone team's
+[slice-drone](https://github.com/Cocycles/slice-drone).
