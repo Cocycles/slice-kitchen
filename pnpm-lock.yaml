@@ -1,0 +1,74 @@
+lockfileVersion: '9.0'
+
+settings:
+  autoInstallPeers: true
+  excludeLinksFromLockfile: false
+
+importers:
+
+  .:
+    devDependencies:
+      typescript:
+        specifier: ^5.9.0
+        version: 5.9.3
+
+  apps/menu:
+    dependencies:
+      '@slice/dough':
+        specifier: workspace:^
+        version: link:../../packages/dough
+      '@slice/money':
+        specifier: workspace:^
+        version: link:../../packages/money
+      '@slice/oven':
+        specifier: workspace:^
+        version: link:../../packages/oven
+      '@slice/toppings':
+        specifier: workspace:^
+        version: link:../../packages/toppings
+
+  packages/dough: {}
+
+  packages/money: {}
+
+  packages/oven:
+    dependencies:
+      '@slice/dough':
+        specifier: workspace:^
+        version: link:../dough
+      '@slice/toppings':
+        specifier: workspace:^
+        version: link:../toppings
+
+  packages/toppings:
+    dependencies:
+      '@slice/money':
+        specifier: workspace:^
+        version: link:../money
+
+  services/billing:
+    dependencies:
+      '@slice/money':
+        specifier: workspace:^
+        version: link:../../packages/money
+      '@slice/oven':
+        specifier: workspace:^
+        version: link:../../packages/oven
+      '@slice/toppings':
+        specifier: workspace:^
+        version: link:../../packages/toppings
+    devDependencies:
+      '@slice/dough':
+        specifier: workspace:^
+        version: link:../../packages/dough
+
+packages:
+
+  typescript@5.9.3:
+    resolution: {integrity: sha512-jl1vZzPDinLr9eUt3J/t7V6FgNEw9QjvBPdysz9KfQDD41fQrC2Y4vKQdiaUpFT4bXlb1RHhLpp8wtm6M5TgSw==}
+    engines: {node: '>=14.17'}
+    hasBin: true
+
+snapshots:
+
+  typescript@5.9.3: {}
