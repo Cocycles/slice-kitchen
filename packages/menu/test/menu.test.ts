@@ -7,5 +7,5 @@ test("lists every topping with its price", () => {
 });
 
 test("bakes the hero pizza", () => {
-  assert.equal(heroPizza().celsius, 250);
+  assert.equal(heroPizza().celsius, 280);
 });

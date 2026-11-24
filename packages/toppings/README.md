@@ -5,7 +5,7 @@ What goes on a pizza, and what it costs.
 ```ts
 import { TOPPINGS, priceOf } from "@slice/toppings";
 
-TOPPINGS; // ["cheese", "basil", "mushroom"]
+TOPPINGS; // ["cheese", "basil", "mushroom", "pineapple"]
 priceOf("mushroom"); // { cents: 120, currency: "USD" }
 ```
 
@@ -13,7 +13,7 @@ priceOf("mushroom"); // { cents: 120, currency: "USD" }
 
 | Export | What it does |
 | --- | --- |
-| `Topping` | `"cheese" \| "basil" \| "mushroom"` |
+| `Topping` | `"cheese" \| "basil" \| "mushroom" \| "pineapple"` (pineapple carries a controversy surcharge) |
 | `TOPPINGS` | every topping, in menu order |
 | `priceOf(topping)` | its price, as `Money` from `@slice/money` |
 

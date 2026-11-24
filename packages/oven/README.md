@@ -1,6 +1,6 @@
 # @slice/oven
 
-Turns rested dough and toppings into a hot pizza, at 250 °C.
+Turns rested dough and toppings into a hot pizza, at 250 °C (or hotter, for pineapple).
 
 ```ts
 import { knead, rest } from "@slice/dough";
@@ -18,7 +18,7 @@ try {
 
 | Export | What it does |
 | --- | --- |
-| `bake(pizza)` | a `HotPizza`; throws `BurntPizzaError` when the dough never rested or there are more than 5 toppings |
+| `bake(pizza, temperature = 250)` | a `HotPizza` baked at `temperature` °C; throws `BurntPizzaError` when the dough never rested or there are more than 5 toppings |
 | `BurntPizzaError` | the pizza didn't survive the oven; `error.pizza` is the one that burnt |
 | `Pizza` | `{ dough: Dough; toppings: Topping[] }` |
 | `HotPizza` | a `Pizza`, plus `bakedAt: Date` and `celsius: number` |

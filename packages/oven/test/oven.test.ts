@@ -11,3 +11,8 @@ test("bakes a rested pizza", () => {
 test("burns dough that never rested", () => {
   assert.throws(() => bake({ dough: knead(250), toppings: ["cheese"] }), BurntPizzaError);
 });
+
+test("bakes pineapple hotter", () => {
+  const hot = bake({ dough: rest(knead(250)), toppings: ["cheese", "pineapple"] }, 280);
+  assert.equal(hot.celsius, 280);
+});
