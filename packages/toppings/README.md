@@ -9,7 +9,7 @@ TOPPINGS; // ["cheese", "basil", "mushroom"]
 priceOf("mushroom"); // { cents: 120, currency: "USD" }
 ```
 
-## API
+## At a glance
 
 | Export | What it does |
 | --- | --- |

@@ -9,7 +9,7 @@ const total = add(money(800), money(150)); // { cents: 950, currency: "USD" }
 format(total); // "$9.50"
 ```
 
-## API
+## At a glance
 
 | Export | What it does |
 | --- | --- |

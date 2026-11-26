@@ -14,7 +14,7 @@ node apps/menu/src/index.ts
 `src/menu.preview.tsx` renders the menu as customers see it (`FullMenu`, `JustCheese`): run `bitx start` and open
 `menu`. On a branch that adds a topping, the preview shows it before anyone deploys.
 
-## API
+## At a glance
 
 | Export | What it does |
 | --- | --- |

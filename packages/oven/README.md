@@ -14,7 +14,7 @@ try {
 }
 ```
 
-## API
+## At a glance
 
 | Export | What it does |
 | --- | --- |

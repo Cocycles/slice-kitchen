@@ -15,7 +15,7 @@ curl -X POST localhost:3000/invoice -d '{"dough":{"flour":250,"water":163,"reste
 # {"total":"$9.50"}
 ```
 
-## API
+## At a glance
 
 | Export | What it does |
 | --- | --- |

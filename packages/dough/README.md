@@ -8,7 +8,7 @@ import { knead, rest } from "@slice/dough";
 const dough = rest(knead(250)); // { flour: 250, water: 163, rested: true }
 ```
 
-## API
+## At a glance
 
 | Export | What it does |
 | --- | --- |
