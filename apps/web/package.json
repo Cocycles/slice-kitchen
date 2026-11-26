@@ -1,0 +1,24 @@
+{
+  "name": "@slice/web",
+  "version": "1.0.0",
+  "private": true,
+  "description": "slice.example: Slice Systems' website",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "@slice/menu": "workspace:^",
+    "@slice/money": "workspace:^",
+    "@slice/toppings": "workspace:^",
+    "next": "^16.4.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0"
+  }
+}

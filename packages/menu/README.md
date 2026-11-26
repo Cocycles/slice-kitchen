@@ -1,9 +1,9 @@
 # @slice/menu
 
-The menu on slice.example, and the hero pizza on its home page, baked fresh on every deploy.
+The menu on slice.example: as text, and as the React component the website renders. Plus the hero pizza, baked fresh on every deploy.
 
 ```sh
-node apps/menu/src/index.ts
+node packages/menu/src/index.ts
 # cheese     $1.50
 # basil      $0.50
 # mushroom   $1.20
@@ -20,6 +20,6 @@ node apps/menu/src/index.ts
 | --- | --- |
 | `renderMenu()` | the menu, one line per topping with its price |
 | `heroPizza()` | the photo pizza: every topping, baked |
-| `Menu` (`src/menu.tsx`) | the menu as a React component |
+| `Menu` (`@slice/menu/menu`) | the menu as a React component; [`apps/web`](../../apps/web) renders it |
 
-Built on `@slice/dough`, `@slice/money`, `@slice/oven` and `@slice/toppings`.
+Built on `@slice/dough`, `@slice/money`, `@slice/oven` and `@slice/toppings`. Used by `@slice/web`.

@@ -12,11 +12,12 @@ slice-kitchen/
 ├── packages/dough       @slice/dough      knead(), rest()
 ├── packages/toppings    @slice/toppings   type Topping, priceOf()
 ├── packages/oven        @slice/oven       bake(), BurntPizzaError
+├── packages/menu        @slice/menu       the menu, as text and as a React component
 ├── services/billing     @slice/billing    the service that charges per pizza
-└── apps/menu            @slice/menu       the menu on the website
+└── apps/web             @slice/web        slice.example: the website (Next.js)
 ```
 
-A plain pnpm workspace with no build step. The one bitx file is a 6-line `workspace.jsonc`: bitx finds the
+A plain pnpm workspace with no build step for the packages; the website is a regular Next.js app. The one bitx file is a 6-line `workspace.jsonc`: bitx finds the
 units from the `package.json` files you already have.
 
 ## Act 1: the pull request that looked fine
@@ -117,21 +118,23 @@ bitx impact --offline --repo ../slice-drone    # Act 3
 See the menu as customers would, on any branch:
 
 ```sh
-bitx start         # the workspace UI: every unit's API, docs and previews; open menu → Preview
+bitx start                        # the workspace UI: every unit's API, docs and previews; open menu → Preview
+pnpm --filter @slice/web dev      # the website itself, at http://localhost:3000
 ```
 
-On `add-pineapple`, the menu preview already shows the new line: `🍕 pineapple  $9.99`.
+On `add-pineapple`, both already show the new line: `🍕 pineapple  $9.99`.
 
 `bitx status` on `main`:
 
 ```
- bitx status · slice-kitchen · ⎇ main                                               6 units · 23 ms
+ bitx status · slice-kitchen · ⎇ main                                               7 units · 47 ms
    slice/billing    service   1.0.0   2 exports
    slice/dough      library   1.2.0   4 exports   used by 3
-   slice/menu       app       1.0.0   2 exports
-   slice/money      library   1.4.0   5 exports   used by 3
+   slice/menu       library   1.0.0   4 exports   used by 1
+   slice/money      library   1.4.0   5 exports   used by 4
    slice/oven       library   2.3.0   4 exports   used by 2
-   slice/toppings   library   1.8.0   3 exports   used by 3
+   slice/toppings   library   1.8.0   3 exports   used by 4
+   slice/web        app       1.0.0   1 export
 ```
 
 bitx reads the APIs from source, and only reads the other repository: nothing is installed, built or written
