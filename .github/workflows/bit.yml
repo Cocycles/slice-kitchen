@@ -48,6 +48,8 @@ jobs:
           restore-keys: bitx-store-${{ runner.os }}-
       - name: Install bitx
         run: npm i -g @cocycles/bitx
+      - name: Install dependencies
+        run: bitx install
       - name: bitx ci run
         # --build: the env's build pipeline runs in this job before the export, instead of Ripple CI's build
         run: bitx ci run --build
