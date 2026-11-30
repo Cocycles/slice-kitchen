@@ -51,8 +51,7 @@ jobs:
       - name: Install dependencies
         run: bitx install
       - name: bitx ci run
-        # --build: the env's build pipeline runs in this job before the export, instead of Ripple CI's build
-        run: bitx ci run --build
+        run: bitx ci run
         env:
           BIT_CONFIG_USER_TOKEN: ${{ secrets.BIT_CONFIG_USER_TOKEN }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
