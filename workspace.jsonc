@@ -1,6 +1,6 @@
 {
   "teambit.workspace/workspace": {
     "name": "slice-kitchen",
-    "defaultScope": "slice"
+    "defaultScope": "cocycles.slice"
   }
 }

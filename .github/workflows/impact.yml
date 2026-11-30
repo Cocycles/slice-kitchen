@@ -21,7 +21,7 @@ jobs:
           cache: pnpm
       - run: pnpm install --frozen-lockfile
       - run: pnpm test
-      - run: npm install -g @cocycles/bitx@next
+      - run: npm install -g @cocycles/bitx
 
       - name: What does this change break?
         run: |
