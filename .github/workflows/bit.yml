@@ -55,4 +55,7 @@ jobs:
         env:
           BIT_CONFIG_USER_TOKEN: ${{ secrets.BIT_CONFIG_USER_TOKEN }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: bit.cloud's answer (on failure)
+        if: failure()
+        run: grep -h "final response" ~/.bitx/logs/*.log 2>/dev/null | tail -3 || true
 # <<< bitx ci
