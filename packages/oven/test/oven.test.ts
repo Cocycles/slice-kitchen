@@ -1,15 +1,15 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { knead, rest } from "@cocycles/slice.dough";
-import { BurntPizzaError, bake } from "../src/index.ts";
+import { OvenError, bake } from "../src/index.ts";
 
 test("bakes a rested pizza", () => {
-  const hot = bake({ dough: rest(knead(250)), toppings: ["cheese", "basil"] });
+  const hot = bake({ dough: rest(knead(250)), toppings: ["cheese", "basil"] }, 250);
   assert.equal(hot.celsius, 250);
 });
 
 test("burns dough that never rested", () => {
-  assert.throws(() => bake({ dough: knead(250), toppings: ["cheese"] }), BurntPizzaError);
+  assert.throws(() => bake({ dough: knead(250), toppings: ["cheese"] }, 250), OvenError);
 });
 
 test("bakes pineapple hotter", () => {

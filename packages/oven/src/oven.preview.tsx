@@ -1,11 +1,11 @@
 import { knead, rest } from "@cocycles/slice.dough";
 import type { Topping } from "@cocycles/slice.toppings";
-import { bake, BurntPizzaError } from "./index.ts";
+import { bake, OvenError } from "./index.ts";
 
 const card = { fontFamily: "system-ui", border: "1px solid #ddd", borderRadius: 12, padding: 16, maxWidth: 280 };
 
 /** Bakes the pizza live and shows what comes out of the oven, or why nothing did. */
-function PizzaCard({ toppings, rested = true, temperature }: { toppings: Topping[]; rested?: boolean; temperature?: number }) {
+function PizzaCard({ toppings, rested = true, temperature = 250 }: { toppings: Topping[]; rested?: boolean; temperature?: number }) {
   const dough = rested ? rest(knead(250)) : knead(250);
   try {
     const hot = bake({ dough, toppings }, temperature);
@@ -19,7 +19,7 @@ function PizzaCard({ toppings, rested = true, temperature }: { toppings: Topping
       </div>
     );
   } catch (error) {
-    if (!(error instanceof BurntPizzaError)) throw error;
+    if (!(error instanceof OvenError)) throw error;
     return (
       <div style={{ ...card, background: "#2b2b2b", color: "#eee" }}>
         <div style={{ fontSize: 40 }}>🔥</div>
