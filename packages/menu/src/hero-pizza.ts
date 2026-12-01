@@ -1,0 +1,8 @@
+import { knead, rest } from "@slice/dough";
+import { bake, type HotPizza } from "@slice/oven";
+import { TOPPINGS } from "@slice/toppings";
+
+/** The photo pizza on the home page, baked fresh on every deploy. */
+export function heroPizza(): HotPizza {
+  return bake({ dough: rest(knead(250)), toppings: [...TOPPINGS] }, 280);
+}
