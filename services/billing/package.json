@@ -11,6 +11,10 @@
     "@slice/toppings": "workspace:^"
   },
   "devDependencies": {
-    "@slice/dough": "workspace:^"
+    "@slice/dough": "workspace:^",
+    "@bitdev/general.envs.js-env": "0.0.9"
+  },
+  "bit": {
+    "env": "bitdev.general/envs/js-env@0.0.9"
   }
 }
