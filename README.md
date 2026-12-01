@@ -26,7 +26,7 @@ releases the changed units. Each unit's README is its docs page, and its `*.prev
 
 ## Act 1: the pull request that looked fine
 
-The new AI intern opened [**"Add pineapple 🍍 (customers asked, sorry)"**](../../pull/1). Pineapple is already on
+The new AI intern opened [**"A pineapple-ready oven 🍍 (customers asked, sorry)"**](../../pull/1). Pineapple is already on
 the menu, so the PR is about the oven:
 
 - `oven`: `bake()` now *requires* a `temperature`. "Explicit is better than implicit," says the intern.
