@@ -14,6 +14,11 @@ try {
 }
 ```
 
+## Preview
+
+`src/oven.preview.tsx` bakes pizzas live (`Margherita`, `Pineapple`, and `Burnt`, from dough that never rested):
+run `bitx start` and open `oven`.
+
 ## At a glance
 
 | Export | What it does |

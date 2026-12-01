@@ -9,6 +9,10 @@ TOPPINGS; // ["cheese", "basil", "mushroom", "pineapple"]
 priceOf("mushroom"); // { cents: 120, currency: "USD" }
 ```
 
+## Preview
+
+`src/toppings.preview.tsx` renders the price list (`PriceList`): run `bitx start` and open `toppings`.
+
 ## At a glance
 
 | Export | What it does |

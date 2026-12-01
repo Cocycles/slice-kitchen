@@ -9,6 +9,11 @@ const total = add(money(800), money(150)); // { cents: 950, currency: "USD" }
 format(total); // "$9.50"
 ```
 
+## Preview
+
+`src/money.preview.tsx` shows the same amounts in every currency (`Amounts`) and a margherita's bill: run
+`bitx start` and open `money`.
+
 ## At a glance
 
 | Export | What it does |
