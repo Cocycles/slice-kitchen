@@ -48,10 +48,10 @@ jobs:
           restore-keys: bitx-store-${{ runner.os }}-
       - name: Install bitx
         run: npm i -g @cocycles/bitx
-      - name: Install dependencies
-        run: bitx install
       - name: bitx ci run
-        run: bitx ci run
+        # --no-verify: the pull request's lane is exported without building it here, until the packages' own build
+        # scripts are what bitx builds with
+        run: bitx ci run --no-verify
         env:
           BIT_CONFIG_USER_TOKEN: ${{ secrets.BIT_CONFIG_USER_TOKEN }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
