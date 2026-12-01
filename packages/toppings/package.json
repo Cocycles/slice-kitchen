@@ -1,6 +1,6 @@
 {
   "name": "@slice/toppings",
-  "version": "1.8.3",
+  "version": "1.8.4",
   "type": "module",
   "main": "src/index.ts",
   "types": "src/index.ts",
