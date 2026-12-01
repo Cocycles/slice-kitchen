@@ -14,13 +14,13 @@ importers:
 
   apps/web:
     dependencies:
-      '@slice/menu':
+      '@cocycles/slice.menu':
         specifier: workspace:^
         version: link:../../packages/menu
-      '@slice/money':
+      '@cocycles/slice.money':
         specifier: workspace:^
         version: link:../../packages/money
-      '@slice/toppings':
+      '@cocycles/slice.toppings':
         specifier: workspace:^
         version: link:../../packages/toppings
       next:
@@ -54,16 +54,16 @@ importers:
 
   packages/menu:
     dependencies:
-      '@slice/dough':
+      '@cocycles/slice.dough':
         specifier: workspace:^
         version: link:../dough
-      '@slice/money':
+      '@cocycles/slice.money':
         specifier: workspace:^
         version: link:../money
-      '@slice/oven':
+      '@cocycles/slice.oven':
         specifier: workspace:^
         version: link:../oven
-      '@slice/toppings':
+      '@cocycles/slice.toppings':
         specifier: workspace:^
         version: link:../toppings
       react:
@@ -91,10 +91,10 @@ importers:
 
   packages/oven:
     dependencies:
-      '@slice/dough':
+      '@cocycles/slice.dough':
         specifier: workspace:^
         version: link:../dough
-      '@slice/toppings':
+      '@cocycles/slice.toppings':
         specifier: workspace:^
         version: link:../toppings
     devDependencies:
@@ -104,7 +104,7 @@ importers:
 
   packages/toppings:
     dependencies:
-      '@slice/money':
+      '@cocycles/slice.money':
         specifier: workspace:^
         version: link:../money
     devDependencies:
@@ -114,20 +114,20 @@ importers:
 
   services/billing:
     dependencies:
-      '@slice/money':
+      '@cocycles/slice.money':
         specifier: workspace:^
         version: link:../../packages/money
-      '@slice/oven':
+      '@cocycles/slice.oven':
         specifier: workspace:^
         version: link:../../packages/oven
-      '@slice/toppings':
+      '@cocycles/slice.toppings':
         specifier: workspace:^
         version: link:../../packages/toppings
     devDependencies:
       '@bitdev/general.envs.js-env':
         specifier: 0.0.9
         version: 0.0.9(@swc/helpers@0.5.23)(react-refresh@0.18.0)(rollup@4.68.8)(rxjs@7.8.2)(sass-embedded@1.108.2)(typescript@5.9.3)(vite@8.3.8(@types/node@22.13.14)(sass-embedded@1.108.2)(sass@1.108.2)(terser@5.51.4)(yaml@2.9.1))
-      '@slice/dough':
+      '@cocycles/slice.dough':
         specifier: workspace:^
         version: link:../../packages/dough
 

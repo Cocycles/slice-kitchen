@@ -1,9 +1,9 @@
-# @slice/billing
+# @cocycles/slice.billing
 
 The service that charges per pizza: an $8.00 base, plus each topping.
 
 ```ts
-import { invoice, start } from "@slice/billing";
+import { invoice, start } from "@cocycles/slice.billing";
 
 invoice({ dough, toppings: ["cheese", "basil"] }); // { cents: 1000, currency: "USD" }
 
@@ -22,4 +22,4 @@ curl -X POST localhost:3000/invoice -d '{"dough":{"flour":250,"water":163,"reste
 | `invoice(pizza)` | what a pizza costs, as `Money` |
 | `start(port = 3000)` | the HTTP server (Node's own `http`, no framework) |
 
-Built on `@slice/money`, `@slice/oven` and `@slice/toppings`.
+Built on `@cocycles/slice.money`, `@cocycles/slice.oven` and `@cocycles/slice.toppings`.

@@ -1,6 +1,6 @@
-import { Menu } from "@slice/menu/menu";
-import { format, money } from "@slice/money";
-import { TOPPINGS } from "@slice/toppings";
+import { Menu } from "@cocycles/slice.menu/menu";
+import { format, money } from "@cocycles/slice.money";
+import { TOPPINGS } from "@cocycles/slice.toppings";
 
 const BASE = money(800);
 

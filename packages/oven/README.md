@@ -1,10 +1,10 @@
-# @slice/oven
+# @cocycles/slice.oven
 
 Turns rested dough and toppings into a hot pizza, at 250 °C (or hotter, for pineapple).
 
 ```ts
-import { knead, rest } from "@slice/dough";
-import { BurntPizzaError, bake } from "@slice/oven";
+import { knead, rest } from "@cocycles/slice.dough";
+import { BurntPizzaError, bake } from "@cocycles/slice.oven";
 
 try {
   const pizza = bake({ dough: rest(knead(250)), toppings: ["cheese", "basil"] });
@@ -28,5 +28,5 @@ run `bitx start` and open `oven`.
 | `Pizza` | `{ dough: Dough; toppings: Topping[] }` |
 | `HotPizza` | a `Pizza`, plus `bakedAt: Date` and `celsius: number` |
 
-Used by `@slice/billing`, `@slice/menu`, and [slice-drone](https://github.com/Cocycles/slice-drone), which
+Used by `@cocycles/slice.billing`, `@cocycles/slice.menu`, and [slice-drone](https://github.com/Cocycles/slice-drone), which
 calls `bake()` at pickup and catches `BurntPizzaError`.

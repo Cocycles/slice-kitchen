@@ -1,6 +1,6 @@
 import { createServer, type Server } from "node:http";
-import { format } from "@slice/money";
-import type { Pizza } from "@slice/oven";
+import { format } from "@cocycles/slice.money";
+import type { Pizza } from "@cocycles/slice.oven";
 import { invoice } from "./invoice.ts";
 
 /** POST /invoice with a pizza, get its price back. */

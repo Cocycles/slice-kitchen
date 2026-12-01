@@ -1,5 +1,5 @@
-import { format } from "@slice/money";
-import { TOPPINGS, priceOf, type Topping } from "@slice/toppings";
+import { format } from "@cocycles/slice.money";
+import { TOPPINGS, priceOf, type Topping } from "@cocycles/slice.toppings";
 
 export interface MenuProps {
   toppings?: readonly Topping[];

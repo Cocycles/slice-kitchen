@@ -1,5 +1,5 @@
-import { format } from "@slice/money";
-import { TOPPINGS, priceOf } from "@slice/toppings";
+import { format } from "@cocycles/slice.money";
+import { TOPPINGS, priceOf } from "@cocycles/slice.toppings";
 
 /** The menu on slice.example, one line per topping. */
 export function renderMenu(): string {

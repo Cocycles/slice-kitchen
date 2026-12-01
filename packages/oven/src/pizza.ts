@@ -1,5 +1,5 @@
-import type { Dough } from "@slice/dough";
-import type { Topping } from "@slice/toppings";
+import type { Dough } from "@cocycles/slice.dough";
+import type { Topping } from "@cocycles/slice.toppings";
 
 export interface Pizza {
   dough: Dough;

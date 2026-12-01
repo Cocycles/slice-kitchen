@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { knead, rest } from "@slice/dough";
+import { knead, rest } from "@cocycles/slice.dough";
 import { BurntPizzaError, bake } from "../src/index.ts";
 
 test("bakes a rested pizza", () => {

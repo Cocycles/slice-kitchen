@@ -1,6 +1,6 @@
-import { add, money, type Money } from "@slice/money";
-import type { Pizza } from "@slice/oven";
-import { priceOf } from "@slice/toppings";
+import { add, money, type Money } from "@cocycles/slice.money";
+import type { Pizza } from "@cocycles/slice.oven";
+import { priceOf } from "@cocycles/slice.toppings";
 
 const BASE_PRICE = money(800);
 

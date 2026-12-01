@@ -1,5 +1,5 @@
 {
-  "name": "@slice/menu",
+  "name": "@cocycles/slice.menu",
   "version": "1.2.0",
   "type": "module",
   "main": "src/index.ts",
@@ -9,10 +9,10 @@
     "./menu": "./src/menu.tsx"
   },
   "dependencies": {
-    "@slice/dough": "workspace:^",
-    "@slice/money": "workspace:^",
-    "@slice/oven": "workspace:^",
-    "@slice/toppings": "workspace:^",
+    "@cocycles/slice.dough": "workspace:^",
+    "@cocycles/slice.money": "workspace:^",
+    "@cocycles/slice.oven": "workspace:^",
+    "@cocycles/slice.toppings": "workspace:^",
     "react": "^19.0.0",
     "react-dom": "^19.0.0"
   },

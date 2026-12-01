@@ -1,4 +1,4 @@
-# @slice/menu
+# @cocycles/slice.menu
 
 The menu on slice.example: as text, and as the React component the website renders. Plus the hero pizza, baked fresh on every deploy.
 
@@ -20,6 +20,6 @@ node packages/menu/src/index.ts
 | --- | --- |
 | `renderMenu()` | the menu, one line per topping with its price |
 | `heroPizza()` | the photo pizza: every topping, baked |
-| `Menu` (`@slice/menu/menu`) | the menu as a React component; [`apps/web`](../../apps/web) renders it |
+| `Menu` (`@cocycles/slice.menu/menu`) | the menu as a React component; [`apps/web`](../../apps/web) renders it |
 
-Built on `@slice/dough`, `@slice/money`, `@slice/oven` and `@slice/toppings`. Used by `@slice/web`.
+Built on `@cocycles/slice.dough`, `@cocycles/slice.money`, `@cocycles/slice.oven` and `@cocycles/slice.toppings`. Used by `@cocycles/slice.web`.

@@ -1,4 +1,4 @@
-import { money, type Money } from "@slice/money";
+import { money, type Money } from "@cocycles/slice.money";
 import type { Topping } from "./topping.ts";
 
 export function priceOf(topping: Topping): Money {

@@ -1,9 +1,9 @@
-# @slice/dough
+# @cocycles/slice.dough
 
 Every pizza starts here. 65% hydration. Non-negotiable.
 
 ```ts
-import { knead, rest } from "@slice/dough";
+import { knead, rest } from "@cocycles/slice.dough";
 
 const dough = rest(knead(250)); // { flour: 250, water: 163, rested: true }
 ```
@@ -17,5 +17,5 @@ const dough = rest(knead(250)); // { flour: 250, water: 163, rested: true }
 | `Dough` | `{ flour: Grams; water: Grams; rested: boolean }` |
 | `Grams` | `number` |
 
-Used by `@slice/oven`, `@slice/menu`, and the drone team's
+Used by `@cocycles/slice.oven`, `@cocycles/slice.menu`, and the drone team's
 [slice-drone](https://github.com/Cocycles/slice-drone).

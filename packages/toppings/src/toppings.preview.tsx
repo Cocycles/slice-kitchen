@@ -1,4 +1,4 @@
-import { format } from "@slice/money";
+import { format } from "@cocycles/slice.money";
 import { TOPPINGS, priceOf } from "./index.ts";
 
 /** Every topping and what it adds to the pizza. Pineapple's surcharge is not a typo. */

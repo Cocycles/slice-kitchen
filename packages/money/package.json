@@ -1,5 +1,5 @@
 {
-  "name": "@slice/money",
+  "name": "@cocycles/slice.money",
   "version": "1.4.4",
   "type": "module",
   "main": "src/index.ts",

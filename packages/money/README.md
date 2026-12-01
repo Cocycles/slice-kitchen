@@ -1,9 +1,9 @@
-# @slice/money
+# @cocycles/slice.money
 
 Money, in cents, so nobody ever owes $0.30000000000000004.
 
 ```ts
-import { add, format, money } from "@slice/money";
+import { add, format, money } from "@cocycles/slice.money";
 
 const total = add(money(800), money(150)); // { cents: 950, currency: "USD" }
 format(total); // "$9.50"
@@ -24,4 +24,4 @@ format(total); // "$9.50"
 | `Money` | `{ cents: number; currency: Currency }` |
 | `Currency` | `"USD" \| "EUR"` (crypto was discussed; crypto was declined) |
 
-Used by `@slice/toppings`, `@slice/billing` and `@slice/menu`.
+Used by `@cocycles/slice.toppings`, `@cocycles/slice.billing` and `@cocycles/slice.menu`.

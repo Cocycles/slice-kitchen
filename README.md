@@ -8,13 +8,13 @@ and builds on these packages.
 
 ```
 slice-kitchen/
-├── packages/money       @slice/money      Money, add(), format()
-├── packages/dough       @slice/dough      knead(), rest()
-├── packages/toppings    @slice/toppings   type Topping, priceOf()
-├── packages/oven        @slice/oven       bake(), BurntPizzaError
-├── packages/menu        @slice/menu       the menu, as text and as a React component
-├── services/billing     @slice/billing    the service that charges per pizza
-└── apps/web             @slice/web        slice.example: the website (Next.js)
+├── packages/money       @cocycles/slice.money      Money, add(), format()
+├── packages/dough       @cocycles/slice.dough      knead(), rest()
+├── packages/toppings    @cocycles/slice.toppings   type Topping, priceOf()
+├── packages/oven        @cocycles/slice.oven       bake(), BurntPizzaError
+├── packages/menu        @cocycles/slice.menu       the menu, as text and as a React component
+├── services/billing     @cocycles/slice.billing    the service that charges per pizza
+└── apps/web             @cocycles/slice.web        slice.example: the website (Next.js)
 ```
 
 A plain pnpm workspace with no build step for the packages; the website is a regular Next.js app. The one bitx file
@@ -116,7 +116,7 @@ See it as customers would:
 
 ```sh
 bitx start                        # every unit's API, docs and previews: the menu, the price list, a burnt pizza
-pnpm --filter @slice/web dev      # the website itself, at http://localhost:3000
+pnpm --filter @cocycles/slice.web dev      # the website itself, at http://localhost:3000
 ```
 
 bitx reads the APIs from source, and only reads the other repository: nothing is installed, built or written
