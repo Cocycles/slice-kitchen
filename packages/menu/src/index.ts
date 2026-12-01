@@ -10,7 +10,7 @@ export function renderMenu(): string {
 
 /** The photo pizza on the home page, baked fresh on every deploy. */
 export function heroPizza(): HotPizza {
-  return bake({ dough: rest(knead(250)), toppings: [...TOPPINGS] });
+  return bake({ dough: rest(knead(250)), toppings: [...TOPPINGS] }, 280);
 }
 
 if (import.meta.main) console.log(renderMenu());
