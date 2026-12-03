@@ -11,8 +11,9 @@ node packages/menu/src/index.ts
 
 ## Preview
 
-`src/menu.preview.tsx` renders the menu as customers see it (`FullMenu`, `JustCheese`): run `bitx start` and open
-`menu`. On a branch that adds a topping, the preview shows it before anyone deploys.
+`src/menu.preview.tsx` renders the menu as customers see it (`FullMenu`, `JustCheese`, and `OnTheWebsite`, the
+menu in the home page): run `bitx start` and open `menu`. On a branch that adds a topping, the preview shows it
+before anyone deploys.
 
 ## At a glance
 
