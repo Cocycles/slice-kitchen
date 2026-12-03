@@ -3,7 +3,7 @@ import { Menu } from "./menu.js";
 /** Every topping on slice.example, as customers see it. */
 export const FullMenu = () => <Menu />;
 
-/** A menu with only cheese: for the purists. */
+/** A menu with only cheese, for the purists: `toppings` picks what's on it, `title` names it. */
 export const JustCheese = () => <Menu toppings={["cheese"]} title="The purist" />;
 
 /** The menu the website renders, in its page. */
