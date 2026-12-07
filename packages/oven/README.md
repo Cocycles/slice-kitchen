@@ -3,11 +3,11 @@
 Turns rested dough and toppings into a hot pizza, at 250 °C (or hotter, for pineapple).
 
 ```ts
-import { knead, rest } from "@cocycles/slice.dough";
+import { knead, proof } from "@cocycles/slice.dough";
 import { BurntPizzaError, bake } from "@cocycles/slice.oven";
 
 try {
-  const pizza = bake({ dough: rest(knead(250)), toppings: ["cheese", "basil"] });
+  const pizza = bake({ dough: proof(knead(250)), toppings: ["cheese", "basil"] });
   pizza.celsius; // 250
 } catch (error) {
   if (error instanceof BurntPizzaError) console.log("not worth delivering:", error.message);
