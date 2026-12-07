@@ -27,6 +27,11 @@
       "version": "2.3.6",
       "exported": true
     },
+    "packages/sauce": {
+      "id": "cocycles.slice/sauce",
+      "version": "0.0.1",
+      "exported": true
+    },
     "packages/toppings": {
       "id": "cocycles.slice/toppings",
       "version": "1.8.6",
