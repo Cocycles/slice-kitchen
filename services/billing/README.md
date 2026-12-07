@@ -1,5 +1,7 @@
 # @cocycles/slice.billing
 
+An e2e test of bitx ci: edited, closed and reopened.
+
 The service that charges per pizza: an $8.00 base, plus each topping.
 
 ```ts
