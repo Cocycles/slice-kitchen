@@ -3,9 +3,9 @@
 Every pizza starts here. 65% hydration. Non-negotiable.
 
 ```ts
-import { knead, proof } from "@cocycles/slice.dough";
+import { knead, rest } from "@cocycles/slice.dough";
 
-const dough = proof(knead(250)); // { flour: 250, water: 163, rested: true }
+const dough = rest(knead(250)); // { flour: 250, water: 163, rested: true }
 ```
 
 ## At a glance
@@ -13,7 +13,7 @@ const dough = proof(knead(250)); // { flour: 250, water: 163, rested: true }
 | Export | What it does |
 | --- | --- |
 | `knead(flour)` | fresh dough from grams of flour, at 65% hydration |
-| `proof(dough)` | rested dough (the oven won't bake anything else) |
+| `rest(dough)` | rested dough (the oven won't bake anything else) |
 | `Dough` | `{ flour: Grams; water: Grams; rested: boolean }` |
 | `Grams` | `number` |
 
