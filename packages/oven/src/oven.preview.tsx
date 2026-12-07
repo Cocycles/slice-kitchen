@@ -1,4 +1,4 @@
-import { knead, rest } from "@cocycles/slice.dough";
+import { knead, proof } from "@cocycles/slice.dough";
 import type { Topping } from "@cocycles/slice.toppings";
 import { bake, BurntPizzaError } from "./index.ts";
 
@@ -6,7 +6,7 @@ const card = { fontFamily: "system-ui", border: "1px solid #ddd", borderRadius: 
 
 /** Bakes the pizza live and shows what comes out of the oven, or why nothing did. */
 function PizzaCard({ toppings, rested = true, temperature }: { toppings: Topping[]; rested?: boolean; temperature?: number }) {
-  const dough = rested ? rest(knead(250)) : knead(250);
+  const dough = rested ? proof(knead(250)) : knead(250);
   try {
     const hot = bake({ dough, toppings }, temperature);
     return (
