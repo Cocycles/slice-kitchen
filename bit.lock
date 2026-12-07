@@ -4,17 +4,17 @@
   "components": {
     "apps/web": {
       "id": "cocycles.slice/web",
-      "version": "1.0.9",
+      "version": "1.0.10",
       "exported": true
     },
     "packages/dough": {
       "id": "cocycles.slice/dough",
-      "version": "2.0.2",
+      "version": "3.0.0",
       "exported": true
     },
     "packages/menu": {
       "id": "cocycles.slice/menu",
-      "version": "1.3.3",
+      "version": "1.3.4",
       "exported": true
     },
     "packages/money": {
@@ -24,7 +24,7 @@
     },
     "packages/oven": {
       "id": "cocycles.slice/oven",
-      "version": "2.3.9",
+      "version": "2.3.10",
       "exported": true
     },
     "packages/toppings": {
@@ -34,7 +34,7 @@
     },
     "services/billing": {
       "id": "cocycles.slice/billing",
-      "version": "1.0.9",
+      "version": "1.0.10",
       "exported": true
     }
   },
