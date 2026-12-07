@@ -8,6 +8,11 @@ import { knead, proof } from "@cocycles/slice.dough";
 const dough = proof(knead(250)); // { flour: 250, water: 163, rested: true }
 ```
 
+## Preview
+
+`src/dough.preview.tsx` kneads dough live (`KneadAndRest`: the same dough before and after resting, and `Sizes`: the
+dough for each pizza size): run `bitx start` and open `dough`.
+
 ## At a glance
 
 | Export | What it does |
