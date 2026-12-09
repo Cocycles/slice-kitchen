@@ -13,7 +13,7 @@ slice-kitchen/
 ├── packages/toppings    @cocycles/slice.toppings   type Topping, priceOf()
 ├── packages/oven        @cocycles/slice.oven       bake(), BurntPizzaError
 ├── packages/menu        @cocycles/slice.menu       the menu, as text and as a React component
-├── services/billing     @cocycles/slice.billing    the service that charges per pizza
+├── services/payments    @cocycles/slice.billing    the service that charges per pizza
 └── apps/web             @cocycles/slice.web        slice.example: the website (Next.js)
 ```
 
