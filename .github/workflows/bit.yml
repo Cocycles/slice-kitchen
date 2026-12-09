@@ -1,29 +1,33 @@
-# >>> bitx ci (managed, template v1) sha1:6d7059c854eb
+# >>> bitx ci (managed, template v4) sha1:aa5b41ada733
 # Bit CI, written by `bitx ci init`. `bitx ci run` reads the GitHub event and runs the matching step:
-#   - a push to a branch, a pull request opened / synchronized / reopened: the branch's lane snapped and exported;
+#   - a pull request opened / synchronized / reopened: its branch's lane snapped and exported (one run per change:
+#     a push to a branch without a pull request runs nothing and gets no lane, as with legacy's template);
 #     for a pull request, its bit.cloud change request opened or updated and the Ripple CI build reported on it
-#     (the "Bit" comment and check run)
-#   - a pull request's title or description edited: its change request updated
-#   - a push to main (a merge): the components tagged and exported, .bitmap committed back [skip ci]
+#     (the "bitx" comment and check run)
+#   - with --change-request, add `edited` to the pull_request types: an edited title or description updates it
+#   - a push to main (a merge): with a .bitmap, the components tagged and exported, .bitmap committed back
+#     [skip ci]; in manifest mode, the release pull request (bitx/release) updated with the next versions - merging
+#     it tags and exports (it needs Settings → Actions → General → "Allow GitHub Actions to create and approve pull
+#     requests")
 #   - a pull request closed without merging, a branch deleted: its lane archived
 name: Bit
 
 on:
   push:
-    branches: ['**']
-    tags-ignore: ['**']
+    branches: ['main']
   pull_request:
-    types: [opened, synchronize, reopened, closed, edited]
+    types: [opened, synchronize, reopened, closed]
   delete:
 
 permissions:
-  contents: write # the .bitmap commit `bitx ci merge` pushes to main
-  pull-requests: write # the "Bit" comment on the pull request
-  checks: write # the "Bit" check run
+  contents: write # the .bitmap commit pushed to main, or the release pull request's branch
+  pull-requests: write # the "bitx" comment on the pull request, and the release pull request
+  checks: write # the "bitx" check run
 
 concurrency:
-  # one run per branch at a time (a pull request's push and its pull_request event share it), never cancelled
-  # mid-export
+  # one run per branch at a time; a running one is never cancelled mid-export. GitHub keeps one pending run per
+  # group and cancels an older pending one: on main, the next run releases its merge too (with a
+  # .bitmap, the bump keywords of every commit since the last .bitmap commit-back)
   group: bit-${{ github.event_name == 'delete' && github.event.ref || github.head_ref || github.ref_name }}
   cancel-in-progress: false
 
@@ -46,16 +50,49 @@ jobs:
           path: ~/.bitx/store
           key: bitx-store-${{ runner.os }}-${{ hashFiles('bit.lock') }}
           restore-keys: bitx-store-${{ runner.os }}-
+      # [gate] bitx built from Cocycles/bitx ed55f86 (the 0.1.0-beta.0 candidate) instead of `npm i -g @cocycles/bitx`:
+      # static musl, as the release builds it; cached per rev (saved right after the build, whatever the job's outcome)
+      - name: Restore bitx (built from source at ed55f86)
+        id: bitx-src
+        uses: actions/cache/restore@v4
+        with:
+          path: ~/.bitx-gate
+          key: bitx-src-${{ runner.os }}-ed55f86-musl
+      - uses: dtolnay/rust-toolchain@stable
+        if: steps.bitx-src.outputs.cache-hit != 'true'
+        with:
+          targets: x86_64-unknown-linux-musl
       - name: Install bitx
-        run: npm i -g @cocycles/bitx
+        run: |
+          if [ ! -x ~/.bitx-gate/bin/bitx ]; then
+            sudo apt-get update -q && sudo apt-get install -y -q musl-tools
+            cargo install --locked --git https://github.com/Cocycles/bitx --rev ed55f86 --target x86_64-unknown-linux-musl --root ~/.bitx-gate bit-cli
+            ln -sf bit ~/.bitx-gate/bin/bitx
+            # musl's loader on a glibc runner makes bitx install musl builds of native packages: gone before bitx runs
+            sudo apt-get purge -y -q musl-tools musl-dev musl
+          fi
+          echo "$HOME/.bitx-gate/bin" >> "$GITHUB_PATH"
+      - name: Save bitx (built from source at ed55f86)
+        if: steps.bitx-src.outputs.cache-hit != 'true'
+        uses: actions/cache/save@v4
+        with:
+          path: ~/.bitx-gate
+          key: bitx-src-${{ runner.os }}-ed55f86-musl
+      - name: bitx version
+        id: bitx
+        run: echo "version=$(bitx --version | awk '{print $NF}')" >> "$GITHUB_OUTPUT"
+      - name: Cache Bit's runtime
+        # Bit's runtime (~1 GB, the envs' build tools' host): one per bitx version, fetched once instead of every run
+        uses: actions/cache@v4
+        with:
+          path: ~/.bitx/runtime
+          key: bitx-runtime-${{ runner.os }}-${{ steps.bitx.outputs.version }}
+          restore-keys: bitx-runtime-${{ runner.os }}-
       - name: bitx ci run
-        # --no-verify: the pull request's lane is exported without building it here, until the packages' own build
-        # scripts are what bitx builds with
-        run: bitx ci run --no-verify
+        # --wait: the pull request's "bitx" check waits for the Ripple CI build and fails with it
+        run: bitx ci run --wait --release-mode pr
         env:
+          # a bit.cloud access token with write access to the workspace's scopes (the repository secret)
           BIT_CONFIG_USER_TOKEN: ${{ secrets.BIT_CONFIG_USER_TOKEN }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-      - name: bit.cloud's answer (on failure)
-        if: failure()
-        run: grep -h "final response" ~/.bitx/logs/*.log 2>/dev/null | tail -3 || true
 # <<< bitx ci
