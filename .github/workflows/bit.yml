@@ -50,34 +50,8 @@ jobs:
           path: ~/.bitx/store
           key: bitx-store-${{ runner.os }}-${{ hashFiles('bit.lock') }}
           restore-keys: bitx-store-${{ runner.os }}-
-      # [gate] bitx built from Cocycles/bitx ed55f86 (the 0.1.0-beta.0 candidate) instead of `npm i -g @cocycles/bitx`:
-      # static musl, as the release builds it; cached per rev (saved right after the build, whatever the job's outcome)
-      - name: Restore bitx (built from source at ed55f86)
-        id: bitx-src
-        uses: actions/cache/restore@v4
-        with:
-          path: ~/.bitx-gate
-          key: bitx-src-${{ runner.os }}-ed55f86-musl
-      - uses: dtolnay/rust-toolchain@stable
-        if: steps.bitx-src.outputs.cache-hit != 'true'
-        with:
-          targets: x86_64-unknown-linux-musl
       - name: Install bitx
-        run: |
-          if [ ! -x ~/.bitx-gate/bin/bitx ]; then
-            sudo apt-get update -q && sudo apt-get install -y -q musl-tools
-            cargo install --locked --git https://github.com/Cocycles/bitx --rev ed55f86 --target x86_64-unknown-linux-musl --root ~/.bitx-gate bit-cli
-            ln -sf bit ~/.bitx-gate/bin/bitx
-            # musl's loader on a glibc runner makes bitx install musl builds of native packages: gone before bitx runs
-            sudo apt-get purge -y -q musl-tools musl-dev musl
-          fi
-          echo "$HOME/.bitx-gate/bin" >> "$GITHUB_PATH"
-      - name: Save bitx (built from source at ed55f86)
-        if: steps.bitx-src.outputs.cache-hit != 'true'
-        uses: actions/cache/save@v4
-        with:
-          path: ~/.bitx-gate
-          key: bitx-src-${{ runner.os }}-ed55f86-musl
+        run: npm i -g @cocycles/bitx
       - name: bitx version
         id: bitx
         run: echo "version=$(bitx --version | awk '{print $NF}')" >> "$GITHUB_OUTPUT"
