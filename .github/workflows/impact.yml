@@ -21,7 +21,26 @@ jobs:
           cache: pnpm
       - run: pnpm install --frozen-lockfile
       - run: pnpm test
-      - run: npm install -g @cocycles/bitx
+      # [gate] bitx built from Cocycles/bitx ed55f86 (the 0.1.0-beta.0 candidate) instead of `npm i -g @cocycles/bitx`:
+      # static musl, as the release builds it; cached per rev, so only the first run builds
+      - name: Cache bitx (built from source at ed55f86)
+        id: bitx-src
+        uses: actions/cache@v4
+        with:
+          path: ~/.bitx-gate
+          key: bitx-src-${{ runner.os }}-ed55f86-musl
+      - uses: dtolnay/rust-toolchain@stable
+        if: steps.bitx-src.outputs.cache-hit != 'true'
+        with:
+          targets: x86_64-unknown-linux-musl
+      - name: Install bitx
+        run: |
+          if [ ! -x ~/.bitx-gate/bin/bitx ]; then
+            sudo apt-get update -q && sudo apt-get install -y -q musl-tools
+            cargo install --locked --git https://github.com/Cocycles/bitx --rev ed55f86 --target x86_64-unknown-linux-musl --root ~/.bitx-gate bit-cli
+            ln -sf bit ~/.bitx-gate/bin/bitx
+          fi
+          echo "$HOME/.bitx-gate/bin" >> "$GITHUB_PATH"
 
       - name: What does this change break?
         run: |
