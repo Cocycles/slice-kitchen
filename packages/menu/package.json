@@ -18,11 +18,11 @@
   },
   "devDependencies": {
     "@types/react": "^19.0.0",
-    "@bitdev/react.react-env": "6.0.34",
+    "@bitdev/react.react-env": "6.0.36",
     "vitest": "^4.1.0"
   },
   "bit": {
-    "env": "bitdev.react/react-env@6.0.34"
+    "env": "bitdev.react/react-env@6.0.36"
   },
   "description": "The menu: as text, and as a React component"
 }
