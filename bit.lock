@@ -5,17 +5,29 @@
     "apps/web": {
       "id": "cocycles.slice/web",
       "version": "1.0.10",
-      "exported": true
+      "exported": true,
+      "nextVersion": {
+        "version": "1.0.11",
+        "message": "release"
+      }
     },
     "packages/dough": {
       "id": "cocycles.slice/dough",
       "version": "3.0.0",
-      "exported": true
+      "exported": true,
+      "nextVersion": {
+        "version": "4.0.0",
+        "message": "release"
+      }
     },
     "packages/menu": {
       "id": "cocycles.slice/menu",
       "version": "1.3.4",
-      "exported": true
+      "exported": true,
+      "nextVersion": {
+        "version": "1.3.5",
+        "message": "release"
+      }
     },
     "packages/money": {
       "id": "cocycles.slice/money",
@@ -25,6 +37,15 @@
     "packages/oven": {
       "id": "cocycles.slice/oven",
       "version": "2.3.10",
+      "exported": true,
+      "nextVersion": {
+        "version": "2.3.11",
+        "message": "release"
+      }
+    },
+    "packages/sauce": {
+      "id": "cocycles.slice/sauce",
+      "version": "0.0.2",
       "exported": true
     },
     "packages/toppings": {
@@ -32,10 +53,14 @@
       "version": "1.8.6",
       "exported": true
     },
-    "services/billing": {
+    "services/payments": {
       "id": "cocycles.slice/billing",
       "version": "1.0.10",
-      "exported": true
+      "exported": true,
+      "nextVersion": {
+        "version": "1.0.11",
+        "message": "release"
+      }
     }
   },
   "packages": {

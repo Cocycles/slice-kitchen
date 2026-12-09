@@ -1,6 +1,6 @@
 {
   "name": "@cocycles/slice.web",
-  "version": "1.0.10",
+  "version": "1.0.11",
   "private": true,
   "description": "slice.example: Slice Systems' website",
   "scripts": {
