@@ -46,12 +46,6 @@ importers:
         specifier: ^19.0.0
         version: 19.2.3(@types/react@19.3.0)
 
-  packages/crust:
-    devDependencies:
-      '@bitdev/general.envs.js-env':
-        specifier: 0.0.9
-        version: 0.0.9(@swc/helpers@0.5.24)(react-refresh@0.18.0)(rollup@4.68.8)(rxjs@7.8.2)(sass-embedded@1.108.2)(typescript@5.9.3)(vite@8.3.8(@types/node@22.13.14)(sass-embedded@1.108.2)(sass@1.108.2)(terser@5.51.4)(yaml@2.9.1))
-
   packages/dough:
     devDependencies:
       '@bitdev/general.envs.js-env':
@@ -117,6 +111,25 @@ importers:
       '@bitdev/general.envs.js-env':
         specifier: 0.0.9
         version: 0.0.9(@swc/helpers@0.5.24)(react-refresh@0.18.0)(rollup@4.68.8)(rxjs@7.8.2)(sass-embedded@1.108.2)(typescript@5.9.3)(vite@8.3.8(@types/node@22.13.14)(sass-embedded@1.108.2)(sass@1.108.2)(terser@5.51.4)(yaml@2.9.1))
+
+  services/payments:
+    dependencies:
+      '@cocycles/slice.money':
+        specifier: workspace:^
+        version: link:../../packages/money
+      '@cocycles/slice.oven':
+        specifier: workspace:^
+        version: link:../../packages/oven
+      '@cocycles/slice.toppings':
+        specifier: workspace:^
+        version: link:../../packages/toppings
+    devDependencies:
+      '@bitdev/general.envs.js-env':
+        specifier: 0.0.9
+        version: 0.0.9(@swc/helpers@0.5.24)(react-refresh@0.18.0)(rollup@4.68.8)(rxjs@7.8.2)(sass-embedded@1.108.2)(typescript@5.9.3)(vite@8.3.8(@types/node@22.13.14)(sass-embedded@1.108.2)(sass@1.108.2)(terser@5.51.4)(yaml@2.9.1))
+      '@cocycles/slice.dough':
+        specifier: workspace:^
+        version: link:../../packages/dough
 
 packages:
 
