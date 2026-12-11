@@ -39,11 +39,12 @@
     },
     "services/payments": {
       "id": "cocycles.slice/billing",
-      "version": "1.0.14",
+      "version": "1.0.15",
       "exported": true,
-      "nextVersion": {
-        "version": "1.0.15",
-        "message": "release"
+      "config": {
+        "teambit.component/remove": {
+          "removed": false
+        }
       }
     }
   },
@@ -64,7 +65,6 @@
       "@types/react-dom": "@types/react-dom@19.2.3",
       "@vitejs/plugin-react": "@vitejs/plugin-react@5.2.0",
       "@vitest/coverage-istanbul": "@vitest/coverage-istanbul@4.1.12",
-      "browserslist": "browserslist@4.28.1",
       "graphql": "graphql@16.15.0",
       "jsdom": "jsdom@29.1.1",
       "next": "next@16.5.1",
