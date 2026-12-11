@@ -1,3 +1,4 @@
+// prices in cents, as the money package keeps them
 import { money, type Money } from "@cocycles/slice.money";
 import type { Topping } from "./topping.ts";
 
