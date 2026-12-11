@@ -1,6 +1,6 @@
 {
   "name": "@cocycles/slice.billing",
-  "version": "1.0.14",
+  "version": "1.0.16",
   "type": "module",
   "main": "src/index.ts",
   "types": "src/index.ts",
