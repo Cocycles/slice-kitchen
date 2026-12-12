@@ -21,14 +21,14 @@ jobs:
           cache: pnpm
       - run: pnpm install --frozen-lockfile
       - run: pnpm test
-      # [gate] bitx built from Cocycles/bitx 06771b7 (the 0.1.0-beta.0 candidate) instead of `npm i -g @cocycles/bitx`:
+      # [gate] bitx built from Cocycles/bitx ffaa09e (the 0.1.0-beta.0 candidate) instead of `npm i -g @cocycles/bitx`:
       # static musl, as the release builds it; cached per rev (saved right after the build, whatever the job's outcome)
-      - name: Restore bitx (built from source at 06771b7)
+      - name: Restore bitx (built from source at ffaa09e)
         id: bitx-src
         uses: actions/cache/restore@v6
         with:
           path: ~/.bitx-gate
-          key: bitx-src-${{ runner.os }}-06771b7-musl
+          key: bitx-src-${{ runner.os }}-ffaa09e-musl
       - uses: dtolnay/rust-toolchain@stable
         if: steps.bitx-src.outputs.cache-hit != 'true'
         with:
@@ -37,18 +37,18 @@ jobs:
         run: |
           if [ ! -x ~/.bitx-gate/bin/bitx ]; then
             sudo apt-get update -q && sudo apt-get install -y -q musl-tools
-            cargo install --locked --git https://github.com/Cocycles/bitx --rev 06771b7 --target x86_64-unknown-linux-musl --root ~/.bitx-gate bit-cli
+            cargo install --locked --git https://github.com/Cocycles/bitx --rev ffaa09e --target x86_64-unknown-linux-musl --root ~/.bitx-gate bit-cli
             ln -sf bit ~/.bitx-gate/bin/bitx
             # musl's loader on a glibc runner makes bitx install musl builds of native packages: gone before bitx runs
             sudo apt-get purge -y -q musl-tools musl-dev musl
           fi
           echo "$HOME/.bitx-gate/bin" >> "$GITHUB_PATH"
-      - name: Save bitx (built from source at 06771b7)
+      - name: Save bitx (built from source at ffaa09e)
         if: steps.bitx-src.outputs.cache-hit != 'true'
         uses: actions/cache/save@v6
         with:
           path: ~/.bitx-gate
-          key: bitx-src-${{ runner.os }}-06771b7-musl
+          key: bitx-src-${{ runner.os }}-ffaa09e-musl
 
       - name: What does this change break?
         run: |
