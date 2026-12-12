@@ -25,7 +25,7 @@ importers:
         version: link:../../packages/toppings
       next:
         specifier: ^16.5.0
-        version: 16.5.1(@babel/core@7.29.0)(@types/node@22.13.14)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@1.98.0)
+        version: 16.5.1(@babel/core@7.29.0)(@types/node@22.20.8)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@1.98.0)
       react:
         specifier: ^19.0.0
         version: 19.3.1
@@ -35,10 +35,10 @@ importers:
     devDependencies:
       '@bitdev/general.envs.js-env':
         specifier: 0.0.9
-        version: 0.0.9(@swc/helpers@0.5.24)(react-refresh@0.14.2)(rollup@4.68.8)(rxjs@7.8.2)(sass-embedded@1.108.2)(typescript@5.9.3)(vite@8.3.8(@types/node@22.13.14)(sass-embedded@1.108.2)(sass@1.98.0)(terser@5.51.4)(yaml@2.9.1))
+        version: 0.0.9(@swc/helpers@0.5.24)(react-refresh@0.14.2)(rollup@4.68.8)(rxjs@7.8.2)(sass-embedded@1.108.2)(typescript@5.9.3)(vite@8.3.8(@types/node@22.20.8)(sass-embedded@1.108.2)(sass@1.98.0)(terser@5.51.4)(yaml@2.9.1))
       '@types/node':
-        specifier: ^22.0.0
-        version: 22.13.14
+        specifier: ^22.15.0
+        version: 22.20.8
       '@types/react':
         specifier: ^19.0.0
         version: 19.3.0
@@ -50,13 +50,13 @@ importers:
     devDependencies:
       '@bitdev/general.envs.js-env':
         specifier: 0.0.9
-        version: 0.0.9(@swc/helpers@0.5.24)(react-refresh@0.18.0)(rollup@4.68.8)(rxjs@7.8.2)(sass-embedded@1.108.2)(typescript@5.9.3)(vite@8.3.8(@types/node@22.13.14)(sass-embedded@1.108.2)(sass@1.108.2)(terser@5.51.4)(yaml@2.9.1))
+        version: 0.0.9(@swc/helpers@0.5.24)(react-refresh@0.18.0)(rollup@4.68.8)(rxjs@7.8.2)(sass-embedded@1.108.2)(typescript@5.9.3)(vite@8.3.8(@types/node@22.20.8)(sass-embedded@1.108.2)(sass@1.108.2)(terser@5.51.4)(yaml@2.9.1))
 
   packages/dough:
     devDependencies:
       '@bitdev/general.envs.js-env':
         specifier: 0.0.9
-        version: 0.0.9(@swc/helpers@0.5.24)(react-refresh@0.18.0)(rollup@4.68.8)(rxjs@7.8.2)(sass-embedded@1.108.2)(typescript@5.9.3)(vite@8.3.8(@types/node@22.13.14)(sass-embedded@1.108.2)(sass@1.108.2)(terser@5.51.4)(yaml@2.9.1))
+        version: 0.0.9(@swc/helpers@0.5.24)(react-refresh@0.18.0)(rollup@4.68.8)(rxjs@7.8.2)(sass-embedded@1.108.2)(typescript@5.9.3)(vite@8.3.8(@types/node@22.20.8)(sass-embedded@1.108.2)(sass@1.108.2)(terser@5.51.4)(yaml@2.9.1))
 
   packages/menu:
     dependencies:
@@ -93,7 +93,7 @@ importers:
     devDependencies:
       '@bitdev/general.envs.js-env':
         specifier: 0.0.9
-        version: 0.0.9(@swc/helpers@0.5.24)(react-refresh@0.18.0)(rollup@4.68.8)(rxjs@7.8.2)(sass-embedded@1.108.2)(typescript@5.9.3)(vite@8.3.8(@types/node@22.13.14)(sass-embedded@1.108.2)(sass@1.108.2)(terser@5.51.4)(yaml@2.9.1))
+        version: 0.0.9(@swc/helpers@0.5.24)(react-refresh@0.18.0)(rollup@4.68.8)(rxjs@7.8.2)(sass-embedded@1.108.2)(typescript@5.9.3)(vite@8.3.8(@types/node@22.20.8)(sass-embedded@1.108.2)(sass@1.108.2)(terser@5.51.4)(yaml@2.9.1))
 
   packages/oven:
     dependencies:
@@ -106,7 +106,7 @@ importers:
     devDependencies:
       '@bitdev/general.envs.js-env':
         specifier: 0.0.9
-        version: 0.0.9(@swc/helpers@0.5.24)(react-refresh@0.18.0)(rollup@4.68.8)(rxjs@7.8.2)(sass-embedded@1.108.2)(typescript@5.9.3)(vite@8.3.8(@types/node@22.13.14)(sass-embedded@1.108.2)(sass@1.108.2)(terser@5.51.4)(yaml@2.9.1))
+        version: 0.0.9(@swc/helpers@0.5.24)(react-refresh@0.18.0)(rollup@4.68.8)(rxjs@7.8.2)(sass-embedded@1.108.2)(typescript@5.9.3)(vite@8.3.8(@types/node@22.20.8)(sass-embedded@1.108.2)(sass@1.108.2)(terser@5.51.4)(yaml@2.9.1))
 
   packages/toppings:
     dependencies:
@@ -116,7 +116,7 @@ importers:
     devDependencies:
       '@bitdev/general.envs.js-env':
         specifier: 0.0.9
-        version: 0.0.9(@swc/helpers@0.5.24)(react-refresh@0.18.0)(rollup@4.68.8)(rxjs@7.8.2)(sass-embedded@1.108.2)(typescript@5.9.3)(vite@8.3.8(@types/node@22.13.14)(sass-embedded@1.108.2)(sass@1.108.2)(terser@5.51.4)(yaml@2.9.1))
+        version: 0.0.9(@swc/helpers@0.5.24)(react-refresh@0.18.0)(rollup@4.68.8)(rxjs@7.8.2)(sass-embedded@1.108.2)(typescript@5.9.3)(vite@8.3.8(@types/node@22.20.8)(sass-embedded@1.108.2)(sass@1.108.2)(terser@5.51.4)(yaml@2.9.1))
 
   services/billing:
     dependencies:
@@ -132,7 +132,7 @@ importers:
     devDependencies:
       '@bitdev/general.envs.js-env':
         specifier: 0.0.9
-        version: 0.0.9(@swc/helpers@0.5.24)(react-refresh@0.18.0)(rollup@4.68.8)(rxjs@7.8.2)(sass-embedded@1.108.2)(typescript@5.9.3)(vite@8.3.8(@types/node@22.13.14)(sass-embedded@1.108.2)(sass@1.108.2)(terser@5.51.4)(yaml@2.9.1))
+        version: 0.0.9(@swc/helpers@0.5.24)(react-refresh@0.18.0)(rollup@4.68.8)(rxjs@7.8.2)(sass-embedded@1.108.2)(typescript@5.9.3)(vite@8.3.8(@types/node@22.20.8)(sass-embedded@1.108.2)(sass@1.108.2)(terser@5.51.4)(yaml@2.9.1))
       '@cocycles/slice.dough':
         specifier: workspace:^
         version: link:../../packages/dough
@@ -2609,6 +2609,9 @@ packages:
 
   '@types/node@22.13.14':
     resolution: {integrity: sha512-Zs/Ollc1SJ8nKUAgc7ivOEdIBM8JAKgrqqUYi2J997JuKO7/tpQC+WCetQ1sypiKCQWHdvdg9wBNpUPEWZae7w==}
+
+  '@types/node@22.20.8':
+    resolution: {integrity: sha512-HIbu2jGjtyPQptTmB/D/rtGXwdz5ZRxQ9AkMJCT/t7jNNg/+91X+pOBGV9/PC1Qt78QXrnptUfkssoDQyWgsAA==}
 
   '@types/parse-json@4.0.2':
     resolution: {integrity: sha512-dISoDXWWQwUquiKsyZ4Ng+HX2KsPL7LyHKHQwgGFEA3IaKac4Obd+h2a/a6waisAoepJlBcx9paWqjA8/HVjCw==}
@@ -6067,6 +6070,9 @@ packages:
   undici-types@6.20.0:
     resolution: {integrity: sha512-Ny6QZ2Nju20vw1SRHe3d9jVu6gJ+4e3+MMpqu7pqE5HT6WsTSlce++GQmK5UXS8mzV8DSYHrQH+Xrf2jVcuKNg==}
 
+  undici-types@6.21.0:
+    resolution: {integrity: sha512-iwDZqg0QAGrg9Rav5H4n0M64c3mkR59cJ6wQp+7C4nI0gsmExaedaYLNO44eT4AtBBwjbTiGPMlt2Md0T9H9JQ==}
+
   undici@7.30.2:
     resolution: {integrity: sha512-mLyPQnHwUxaM/rideoK/+KL8DaAJLRl4aBCfmX444aCSLnIaomqPLtNRe2jdCYcsk5wZzXrDIQC8ZeYNRAYyIA==}
     engines: {node: '>=20.18.1'}
@@ -7307,7 +7313,7 @@ snapshots:
       '@babel/helper-string-parser': 7.29.15
       '@babel/helper-validator-identifier': 7.29.7
 
-  '@bitdev/general.envs.js-env@0.0.9(@swc/helpers@0.5.24)(react-refresh@0.14.2)(rollup@4.68.8)(rxjs@7.8.2)(sass-embedded@1.108.2)(typescript@5.9.3)(vite@8.3.8(@types/node@22.13.14)(sass-embedded@1.108.2)(sass@1.98.0)(terser@5.51.4)(yaml@2.9.1))':
+  '@bitdev/general.envs.js-env@0.0.9(@swc/helpers@0.5.24)(react-refresh@0.14.2)(rollup@4.68.8)(rxjs@7.8.2)(sass-embedded@1.108.2)(typescript@5.9.3)(vite@8.3.8(@types/node@22.20.8)(sass-embedded@1.108.2)(sass@1.98.0)(terser@5.51.4)(yaml@2.9.1))':
     dependencies:
       '@apollo/client': 4.3.8(graphql@16.15.0)(react-dom@19.2.4(react@19.2.4))(react@19.2.4)(rxjs@7.8.2)
       '@babel/core': 7.29.0
@@ -7326,7 +7332,7 @@ snapshots:
       '@types/node': 22.13.14
       '@types/react': 19.2.14
       '@types/react-dom': 19.2.3(@types/react@19.2.14)
-      '@vitejs/plugin-react': 5.2.0(vite@8.3.8(@types/node@22.13.14)(sass-embedded@1.108.2)(sass@1.98.0)(terser@5.51.4)(yaml@2.9.1))
+      '@vitejs/plugin-react': 5.2.0(vite@8.3.8(@types/node@22.20.8)(sass-embedded@1.108.2)(sass@1.98.0)(terser@5.51.4)(yaml@2.9.1))
       browserslist: 4.28.1
       graphql: 16.15.0
       jsdom: 29.1.1
@@ -7377,7 +7383,7 @@ snapshots:
       - webpack-cli
       - webpack-hot-middleware
 
-  '@bitdev/general.envs.js-env@0.0.9(@swc/helpers@0.5.24)(react-refresh@0.18.0)(rollup@4.68.8)(rxjs@7.8.2)(sass-embedded@1.108.2)(typescript@5.9.3)(vite@8.3.8(@types/node@22.13.14)(sass-embedded@1.108.2)(sass@1.108.2)(terser@5.51.4)(yaml@2.9.1))':
+  '@bitdev/general.envs.js-env@0.0.9(@swc/helpers@0.5.24)(react-refresh@0.18.0)(rollup@4.68.8)(rxjs@7.8.2)(sass-embedded@1.108.2)(typescript@5.9.3)(vite@8.3.8(@types/node@22.20.8)(sass-embedded@1.108.2)(sass@1.108.2)(terser@5.51.4)(yaml@2.9.1))':
     dependencies:
       '@apollo/client': 4.3.8(graphql@16.15.0)(react-dom@19.2.4(react@19.2.4))(react@19.2.4)(rxjs@7.8.2)
       '@babel/core': 7.29.0
@@ -7396,7 +7402,7 @@ snapshots:
       '@types/node': 22.13.14
       '@types/react': 19.2.14
       '@types/react-dom': 19.2.3(@types/react@19.2.14)
-      '@vitejs/plugin-react': 5.2.0(vite@8.3.8(@types/node@22.13.14)(sass-embedded@1.108.2)(sass@1.108.2)(terser@5.51.4)(yaml@2.9.1))
+      '@vitejs/plugin-react': 5.2.0(vite@8.3.8(@types/node@22.20.8)(sass-embedded@1.108.2)(sass@1.108.2)(terser@5.51.4)(yaml@2.9.1))
       browserslist: 4.28.1
       graphql: 16.15.0
       jsdom: 29.1.1
@@ -9592,11 +9598,11 @@ snapshots:
   '@types/body-parser@2.2.0':
     dependencies:
       '@types/connect': 3.4.38
-      '@types/node': 22.13.14
+      '@types/node': 22.20.8
 
   '@types/bonjour@3.5.13':
     dependencies:
-      '@types/node': 22.13.14
+      '@types/node': 22.20.8
 
   '@types/chai@5.2.3':
     dependencies:
@@ -9606,11 +9612,11 @@ snapshots:
   '@types/connect-history-api-fallback@1.5.4':
     dependencies:
       '@types/express-serve-static-core': 4.19.9
-      '@types/node': 22.13.14
+      '@types/node': 22.20.8
 
   '@types/connect@3.4.38':
     dependencies:
-      '@types/node': 22.13.14
+      '@types/node': 22.20.8
 
   '@types/debug@4.1.13':
     dependencies:
@@ -9626,7 +9632,7 @@ snapshots:
 
   '@types/express-serve-static-core@4.19.9':
     dependencies:
-      '@types/node': 22.13.14
+      '@types/node': 22.20.8
       '@types/qs': 6.15.1
       '@types/range-parser': 1.2.7
       '@types/send': 1.2.1
@@ -9650,7 +9656,7 @@ snapshots:
 
   '@types/http-proxy@1.17.17':
     dependencies:
-      '@types/node': 22.13.14
+      '@types/node': 22.20.8
 
   '@types/json-schema@7.0.15': {}
 
@@ -9666,11 +9672,15 @@ snapshots:
 
   '@types/node-forge@1.3.14':
     dependencies:
-      '@types/node': 22.13.14
+      '@types/node': 22.20.8
 
   '@types/node@22.13.14':
     dependencies:
       undici-types: 6.20.0
+
+  '@types/node@22.20.8':
+    dependencies:
+      undici-types: 6.21.0
 
   '@types/parse-json@4.0.2': {}
 
@@ -9699,11 +9709,11 @@ snapshots:
   '@types/send@0.17.6':
     dependencies:
       '@types/mime': 1.3.5
-      '@types/node': 22.13.14
+      '@types/node': 22.20.8
 
   '@types/send@1.2.1':
     dependencies:
-      '@types/node': 22.13.14
+      '@types/node': 22.20.8
 
   '@types/serve-index@1.9.4':
     dependencies:
@@ -9712,12 +9722,12 @@ snapshots:
   '@types/serve-static@1.15.10':
     dependencies:
       '@types/http-errors': 2.0.5
-      '@types/node': 22.13.14
+      '@types/node': 22.20.8
       '@types/send': 0.17.6
 
   '@types/sockjs@0.3.36':
     dependencies:
-      '@types/node': 22.13.14
+      '@types/node': 22.20.8
 
   '@types/unist@2.0.11': {}
 
@@ -9725,21 +9735,9 @@ snapshots:
 
   '@types/ws@8.18.2':
     dependencies:
-      '@types/node': 22.13.14
+      '@types/node': 22.20.8
 
   '@ungap/structured-clone@1.4.0': {}
-
-  '@vitejs/plugin-react@5.2.0(vite@8.3.8(@types/node@22.13.14)(sass-embedded@1.108.2)(sass@1.108.2)(terser@5.51.4)(yaml@2.9.1))':
-    dependencies:
-      '@babel/core': 7.29.0
-      '@babel/plugin-transform-react-jsx-self': 7.29.7(@babel/core@7.29.0)
-      '@babel/plugin-transform-react-jsx-source': 7.29.7(@babel/core@7.29.0)
-      '@rolldown/pluginutils': 1.0.0-rc.3
-      '@types/babel__core': 7.20.5
-      react-refresh: 0.18.0
-      vite: 8.3.8(@types/node@22.13.14)(sass-embedded@1.108.2)(sass@1.108.2)(terser@5.51.4)(yaml@2.9.1)
-    transitivePeerDependencies:
-      - supports-color
 
   '@vitejs/plugin-react@5.2.0(vite@8.3.8(@types/node@22.13.14)(sass-embedded@1.108.2)(sass@1.98.0)(terser@5.51.4)(yaml@2.9.1))':
     dependencies:
@@ -9750,6 +9748,30 @@ snapshots:
       '@types/babel__core': 7.20.5
       react-refresh: 0.18.0
       vite: 8.3.8(@types/node@22.13.14)(sass-embedded@1.108.2)(sass@1.98.0)(terser@5.51.4)(yaml@2.9.1)
+    transitivePeerDependencies:
+      - supports-color
+
+  '@vitejs/plugin-react@5.2.0(vite@8.3.8(@types/node@22.20.8)(sass-embedded@1.108.2)(sass@1.108.2)(terser@5.51.4)(yaml@2.9.1))':
+    dependencies:
+      '@babel/core': 7.29.0
+      '@babel/plugin-transform-react-jsx-self': 7.29.7(@babel/core@7.29.0)
+      '@babel/plugin-transform-react-jsx-source': 7.29.7(@babel/core@7.29.0)
+      '@rolldown/pluginutils': 1.0.0-rc.3
+      '@types/babel__core': 7.20.5
+      react-refresh: 0.18.0
+      vite: 8.3.8(@types/node@22.20.8)(sass-embedded@1.108.2)(sass@1.108.2)(terser@5.51.4)(yaml@2.9.1)
+    transitivePeerDependencies:
+      - supports-color
+
+  '@vitejs/plugin-react@5.2.0(vite@8.3.8(@types/node@22.20.8)(sass-embedded@1.108.2)(sass@1.98.0)(terser@5.51.4)(yaml@2.9.1))':
+    dependencies:
+      '@babel/core': 7.29.0
+      '@babel/plugin-transform-react-jsx-self': 7.29.7(@babel/core@7.29.0)
+      '@babel/plugin-transform-react-jsx-source': 7.29.7(@babel/core@7.29.0)
+      '@rolldown/pluginutils': 1.0.0-rc.3
+      '@types/babel__core': 7.20.5
+      react-refresh: 0.18.0
+      vite: 8.3.8(@types/node@22.20.8)(sass-embedded@1.108.2)(sass@1.98.0)(terser@5.51.4)(yaml@2.9.1)
     transitivePeerDependencies:
       - supports-color
 
@@ -11572,7 +11594,7 @@ snapshots:
 
   jest-worker@27.5.1:
     dependencies:
-      '@types/node': 22.13.14
+      '@types/node': 22.20.8
       merge-stream: 2.0.0
       supports-color: 8.1.1
 
@@ -12391,7 +12413,7 @@ snapshots:
 
   neo-async@2.6.2: {}
 
-  next@16.5.1(@babel/core@7.29.0)(@types/node@22.13.14)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@1.98.0):
+  next@16.5.1(@babel/core@7.29.0)(@types/node@22.20.8)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@1.98.0):
     dependencies:
       '@next/env': 16.5.1
       '@next/safe-image-optimization': 0.0.5
@@ -12412,7 +12434,7 @@ snapshots:
       '@next/swc-win32-arm64-msvc': 16.5.1
       '@next/swc-win32-x64-msvc': 16.5.1
       sass: 1.98.0
-      sharp: 0.35.6(@types/node@22.13.14)
+      sharp: 0.35.6(@types/node@22.20.8)
     transitivePeerDependencies:
       - '@babel/core'
       - '@next/safe-image-optimization-wasm32'
@@ -13637,7 +13659,7 @@ snapshots:
       safe-buffer: 5.2.1
       to-buffer: 1.2.2
 
-  sharp@0.35.6(@types/node@22.13.14):
+  sharp@0.35.6(@types/node@22.20.8):
     dependencies:
       '@img/colour': 1.1.0
       detect-libc: 2.1.2
@@ -13668,7 +13690,7 @@ snapshots:
       '@img/sharp-win32-arm64': 0.35.6
       '@img/sharp-win32-ia32': 0.35.6
       '@img/sharp-win32-x64': 0.35.6
-      '@types/node': 22.13.14
+      '@types/node': 22.20.8
     optional: true
 
   shebang-command@2.0.0:
@@ -13980,6 +14002,8 @@ snapshots:
 
   undici-types@6.20.0: {}
 
+  undici-types@6.21.0: {}
+
   undici@7.30.2: {}
 
   unicode-canonical-property-names-ecmascript@2.0.1: {}
@@ -14158,21 +14182,6 @@ snapshots:
       - '@emnapi/core'
       - '@emnapi/runtime'
 
-  vite@8.3.8(@types/node@22.13.14)(sass-embedded@1.108.2)(sass@1.108.2)(terser@5.51.4)(yaml@2.9.1):
-    dependencies:
-      lightningcss: 1.33.0
-      picomatch: 4.0.7
-      postcss: 8.5.33
-      rolldown: 1.2.19
-      tinyglobby: 0.2.17
-    optionalDependencies:
-      '@types/node': 22.13.14
-      fsevents: 2.3.3
-      sass: 1.108.2
-      sass-embedded: 1.108.2
-      terser: 5.51.4
-      yaml: 2.9.1
-
   vite@8.3.8(@types/node@22.13.14)(sass-embedded@1.108.2)(sass@1.98.0)(terser@5.51.4)(yaml@2.9.1):
     dependencies:
       lightningcss: 1.33.0
@@ -14182,6 +14191,36 @@ snapshots:
       tinyglobby: 0.2.17
     optionalDependencies:
       '@types/node': 22.13.14
+      fsevents: 2.3.3
+      sass: 1.98.0
+      sass-embedded: 1.108.2
+      terser: 5.51.4
+      yaml: 2.9.1
+
+  vite@8.3.8(@types/node@22.20.8)(sass-embedded@1.108.2)(sass@1.108.2)(terser@5.51.4)(yaml@2.9.1):
+    dependencies:
+      lightningcss: 1.33.0
+      picomatch: 4.0.7
+      postcss: 8.5.33
+      rolldown: 1.2.19
+      tinyglobby: 0.2.17
+    optionalDependencies:
+      '@types/node': 22.20.8
+      fsevents: 2.3.3
+      sass: 1.108.2
+      sass-embedded: 1.108.2
+      terser: 5.51.4
+      yaml: 2.9.1
+
+  vite@8.3.8(@types/node@22.20.8)(sass-embedded@1.108.2)(sass@1.98.0)(terser@5.51.4)(yaml@2.9.1):
+    dependencies:
+      lightningcss: 1.33.0
+      picomatch: 4.0.7
+      postcss: 8.5.33
+      rolldown: 1.2.19
+      tinyglobby: 0.2.17
+    optionalDependencies:
+      '@types/node': 22.20.8
       fsevents: 2.3.3
       sass: 1.98.0
       sass-embedded: 1.108.2
