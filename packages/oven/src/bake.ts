@@ -1,5 +1,5 @@
-import { BurntPizzaError } from "./errors.ts";
-import type { HotPizza, Pizza } from "./pizza.ts";
+import { BurntPizzaError } from "./errors.js";
+import type { HotPizza, Pizza } from "./pizza.js";
 
 /** More than this and the base goes soggy before the cheese melts. */
 const MAX_TOPPINGS = 5;

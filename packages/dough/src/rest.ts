@@ -1,4 +1,4 @@
-import type { Dough } from "./dough.ts";
+import type { Dough } from "./dough.js";
 
 /** Dough that rested is dough that bakes. */
 export function rest(dough: Dough): Dough {

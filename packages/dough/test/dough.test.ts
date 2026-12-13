@@ -1,6 +1,6 @@
-import { test } from "node:test";
+import { test } from "vitest";
 import assert from "node:assert/strict";
-import { knead, rest } from "../src/index.ts";
+import { knead, rest } from "../src/index.js";
 
 test("kneads at 65% hydration", () => {
   assert.deepEqual(knead(200), { flour: 200, water: 130, rested: false });

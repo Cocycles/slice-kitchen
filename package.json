@@ -8,9 +8,10 @@
     "node": ">=22.18"
   },
   "scripts": {
-    "test": "node --test 'packages/{dough,money,oven,toppings}/test/*.test.ts' 'services/*/test/*.test.ts'"
+    "test": "vitest run"
   },
   "devDependencies": {
-    "typescript": "^5.9.0"
+    "typescript": "^5.9.0",
+    "vitest": "^4.1.0"
   }
 }

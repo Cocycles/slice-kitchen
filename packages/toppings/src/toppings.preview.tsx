@@ -1,5 +1,5 @@
 import { format } from "@cocycles/slice.money";
-import { TOPPINGS, priceOf } from "./index.ts";
+import { TOPPINGS, priceOf } from "./index.js";
 
 /** Every topping and what it adds to the pizza. Pineapple's surcharge is not a typo. */
 export const PriceList = () => (

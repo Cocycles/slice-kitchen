@@ -1,4 +1,4 @@
-export { add } from "./add.ts";
-export { format } from "./format.ts";
-export { money } from "./money.ts";
-export type { Currency, Money } from "./money.ts";
+export { add } from "./add.js";
+export { format } from "./format.js";
+export { money } from "./money.js";
+export type { Currency, Money } from "./money.js";

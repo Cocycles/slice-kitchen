@@ -1,4 +1,4 @@
-import type { Pizza } from "./pizza.ts";
+import type { Pizza } from "./pizza.js";
 
 /** Thrown when a pizza can't survive the oven. */
 export class BurntPizzaError extends Error {

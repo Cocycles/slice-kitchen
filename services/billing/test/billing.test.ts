@@ -1,4 +1,4 @@
-import { test } from "node:test";
+import { test } from "vitest";
 import assert from "node:assert/strict";
 import { knead } from "@cocycles/slice.dough";
 import { money } from "@cocycles/slice.money";

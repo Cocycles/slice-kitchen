@@ -1,7 +1,7 @@
-import { test } from "node:test";
+import { test } from "vitest";
 import assert from "node:assert/strict";
 import { knead, rest } from "@cocycles/slice.dough";
-import { BurntPizzaError, bake } from "../src/index.ts";
+import { BurntPizzaError, bake } from "../src/index.js";
 
 test("bakes a rested pizza", () => {
   const hot = bake({ dough: rest(knead(250)), toppings: ["cheese", "basil"] });

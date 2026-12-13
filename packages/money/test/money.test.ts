@@ -1,6 +1,6 @@
-import { test } from "node:test";
+import { test } from "vitest";
 import assert from "node:assert/strict";
-import { add, format, money } from "../src/index.ts";
+import { add, format, money } from "../src/index.js";
 
 test("adds money in the same currency", () => {
   assert.deepEqual(add(money(150), money(50)), money(200));

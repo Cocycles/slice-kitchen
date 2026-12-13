@@ -1,3 +1,3 @@
-export type { Dough, Grams } from "./dough.ts";
-export { knead } from "./knead.ts";
-export { rest } from "./rest.ts";
+export type { Dough, Grams } from "./dough.js";
+export { knead } from "./knead.js";
+export { rest } from "./rest.js";
