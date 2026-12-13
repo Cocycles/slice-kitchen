@@ -27,15 +27,6 @@
       "version": "2.3.18",
       "exported": true
     },
-    "packages/salad": {
-      "id": "cocycles.slice/salad",
-      "version": "0.0.3",
-      "exported": true,
-      "nextVersion": {
-        "version": "0.0.4",
-        "message": "release"
-      }
-    },
     "packages/toppings": {
       "id": "cocycles.slice/toppings",
       "version": "1.8.9",
@@ -45,6 +36,16 @@
       "id": "cocycles.slice/billing",
       "version": "1.0.20",
       "exported": true
+    },
+    "slice/salad": {
+      "id": "cocycles.slice/salad",
+      "version": "0.0.4",
+      "exported": true,
+      "config": {
+        "teambit.component/remove": {
+          "removed": false
+        }
+      }
     }
   },
   "packages": {
