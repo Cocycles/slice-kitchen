@@ -7,6 +7,16 @@
       "version": "1.0.20",
       "exported": true
     },
+    "packages/crust": {
+      "id": "cocycles.slice/crust",
+      "version": "0.0.2",
+      "exported": true,
+      "config": {
+        "teambit.component/remove": {
+          "removed": false
+        }
+      }
+    },
     "packages/dough": {
       "id": "cocycles.slice/dough",
       "version": "7.0.1",
@@ -29,17 +39,8 @@
     },
     "packages/salad": {
       "id": "cocycles.slice/salad",
-      "version": "0.0.4",
-      "exported": true,
-      "config": {
-        "teambit.component/remove": {
-          "removed": false
-        }
-      },
-      "nextVersion": {
-        "version": "0.0.5",
-        "message": "release"
-      }
+      "version": "0.0.5",
+      "exported": true
     },
     "packages/toppings": {
       "id": "cocycles.slice/toppings",
