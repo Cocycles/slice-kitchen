@@ -29,11 +29,12 @@
     },
     "packages/salad": {
       "id": "cocycles.slice/salad",
-      "version": "0.0.3",
+      "version": "0.0.4",
       "exported": true,
-      "nextVersion": {
-        "version": "0.0.4",
-        "message": "release"
+      "config": {
+        "teambit.component/remove": {
+          "removed": false
+        }
       }
     },
     "packages/toppings": {
