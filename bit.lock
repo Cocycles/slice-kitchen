@@ -35,6 +35,10 @@
         "teambit.component/remove": {
           "removed": false
         }
+      },
+      "nextVersion": {
+        "version": "0.0.5",
+        "message": "release"
       }
     },
     "packages/toppings": {
