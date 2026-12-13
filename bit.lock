@@ -11,10 +11,9 @@
       "id": "cocycles.slice/crust",
       "version": "0.0.1",
       "exported": true,
-      "config": {
-        "teambit.component/remove": {
-          "removed": true
-        }
+      "nextVersion": {
+        "version": "0.0.2",
+        "message": "release"
       }
     },
     "packages/dough": {
@@ -41,10 +40,9 @@
       "id": "cocycles.slice/salad",
       "version": "0.0.1",
       "exported": true,
-      "config": {
-        "teambit.component/remove": {
-          "removed": true
-        }
+      "nextVersion": {
+        "version": "0.0.2",
+        "message": "release"
       }
     },
     "packages/toppings": {
