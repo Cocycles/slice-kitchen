@@ -1,6 +1,7 @@
 import { BurntPizzaError } from "./errors.ts";
 import type { HotPizza, Pizza } from "./pizza.ts";
 
+/** More than this and the base goes soggy before the cheese melts. */
 const MAX_TOPPINGS = 5;
 
 /** `temperature` in °C: pineapple needs more heat to caramelize. Everyone else keeps the classic 250. */
