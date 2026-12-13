@@ -60,14 +60,14 @@ jobs:
           path: ~/.bitx/store
           key: bitx-store-${{ runner.os }}-${{ hashFiles('bit.lock') }}
           restore-keys: bitx-store-${{ runner.os }}-
-      # [gate] bitx built from Cocycles/bitx ffaa09e (the 0.1.0-beta.0 candidate) instead of `npm i -g @cocycles/bitx`:
+      # [gate] bitx built from Cocycles/bitx 6a271cc (the 0.1.0-beta.0 candidate) instead of `npm i -g @cocycles/bitx`:
       # static musl, as the release builds it; cached per rev (saved right after the build, whatever the job's outcome)
-      - name: Restore bitx (built from source at ffaa09e)
+      - name: Restore bitx (built from source at 6a271cc)
         id: bitx-src
         uses: actions/cache/restore@v6
         with:
           path: ~/.bitx-gate
-          key: bitx-src-${{ runner.os }}-ffaa09e-musl
+          key: bitx-src-${{ runner.os }}-6a271cc-musl
       - uses: dtolnay/rust-toolchain@stable
         if: steps.bitx-src.outputs.cache-hit != 'true'
         with:
@@ -76,17 +76,17 @@ jobs:
         run: |
           if [ ! -x ~/.bitx-gate/bin/bitx ]; then
             sudo apt-get update -q && sudo apt-get install -y -q musl-tools
-            cargo install --locked --git https://github.com/Cocycles/bitx --rev ffaa09e --target x86_64-unknown-linux-musl --root ~/.bitx-gate bit-cli
+            cargo install --locked --git https://github.com/Cocycles/bitx --rev 6a271cc --target x86_64-unknown-linux-musl --root ~/.bitx-gate bit-cli
             ln -sf bit ~/.bitx-gate/bin/bitx
             # musl-tools stay installed on purpose: the build run checks M6's fix (libc read from node's ELF interpreter)
           fi
           echo "$HOME/.bitx-gate/bin" >> "$GITHUB_PATH"
-      - name: Save bitx (built from source at ffaa09e)
+      - name: Save bitx (built from source at 6a271cc)
         if: steps.bitx-src.outputs.cache-hit != 'true'
         uses: actions/cache/save@v6
         with:
           path: ~/.bitx-gate
-          key: bitx-src-${{ runner.os }}-ffaa09e-musl
+          key: bitx-src-${{ runner.os }}-6a271cc-musl
       - name: bitx version
         id: bitx
         run: echo "version=$(bitx version --build)" >> "$GITHUB_OUTPUT"
