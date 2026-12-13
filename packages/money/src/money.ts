@@ -7,6 +7,7 @@ export interface Money {
   currency: Currency;
 }
 
+/** `cents` as an integer; `currency` defaults to USD. */
 export function money(cents: number, currency: Currency = "USD"): Money {
   return { cents, currency };
 }
