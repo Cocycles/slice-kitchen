@@ -4,17 +4,18 @@
   "components": {
     "apps/web": {
       "id": "cocycles.slice/web",
-      "version": "1.0.16",
-      "exported": true,
-      "nextVersion": {
-        "version": "1.0.17",
-        "message": "release"
-      }
+      "version": "1.0.17",
+      "exported": true
     },
     "packages/crust": {
       "id": "cocycles.slice/crust",
       "version": "0.0.1",
-      "exported": true
+      "exported": true,
+      "config": {
+        "teambit.component/remove": {
+          "removed": true
+        }
+      }
     },
     "packages/dough": {
       "id": "cocycles.slice/dough",
@@ -23,12 +24,8 @@
     },
     "packages/menu": {
       "id": "cocycles.slice/menu",
-      "version": "1.3.10",
-      "exported": true,
-      "nextVersion": {
-        "version": "1.3.11",
-        "message": "release"
-      }
+      "version": "1.3.11",
+      "exported": true
     },
     "packages/money": {
       "id": "cocycles.slice/money",
@@ -42,10 +39,12 @@
     },
     "packages/salad": {
       "id": "cocycles.slice/salad",
-      "version": "",
-      "nextVersion": {
-        "version": "0.0.1",
-        "message": "release"
+      "version": "0.0.1",
+      "exported": true,
+      "config": {
+        "teambit.component/remove": {
+          "removed": true
+        }
       }
     },
     "packages/toppings": {
