@@ -1,4 +1,4 @@
-import { add, format, money, type Currency } from "./index.ts";
+import { add, format, money, type Currency } from "./index.js";
 
 const CURRENCIES: Currency[] = ["USD", "EUR"];
 

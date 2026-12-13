@@ -12,7 +12,8 @@
   },
   "devDependencies": {
     "@cocycles/slice.dough": "workspace:^",
-    "@bitdev/general.envs.js-env": "0.0.9"
+    "@bitdev/general.envs.js-env": "0.0.9",
+    "vitest": "^4.1.0"
   },
   "bit": {
     "env": "bitdev.general/envs/js-env@0.0.9"

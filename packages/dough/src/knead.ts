@@ -1,4 +1,4 @@
-import type { Dough, Grams } from "./dough.ts";
+import type { Dough, Grams } from "./dough.js";
 
 /** 65% hydration. Non-negotiable. */
 export function knead(flour: Grams): Dough {

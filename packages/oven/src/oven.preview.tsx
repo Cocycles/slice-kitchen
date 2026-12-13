@@ -1,6 +1,6 @@
 import { knead, rest } from "@cocycles/slice.dough";
 import type { Topping } from "@cocycles/slice.toppings";
-import { bake, BurntPizzaError } from "./index.ts";
+import { bake, BurntPizzaError } from "./index.js";
 
 const card = { fontFamily: "system-ui", border: "1px solid #ddd", borderRadius: 12, padding: 16, maxWidth: 280 };
 

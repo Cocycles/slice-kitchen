@@ -1,4 +1,4 @@
-import type { Money } from "./money.ts";
+import type { Money } from "./money.js";
 
 /** `$12.50`, `€9.00` */
 export function format(m: Money): string {
