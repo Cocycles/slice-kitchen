@@ -31,10 +31,9 @@
       "id": "cocycles.slice/salad",
       "version": "0.0.3",
       "exported": true,
-      "config": {
-        "teambit.component/remove": {
-          "removed": true
-        }
+      "nextVersion": {
+        "version": "0.0.4",
+        "message": "release"
       }
     },
     "packages/toppings": {
